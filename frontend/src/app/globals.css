@@ -1,0 +1,485 @@
+@import "tailwindcss";
+
+/*
+ * Virat Kohli Century Calculator — visual theme
+ * A warm, paper-and-scorecard look: cream paper, ink-green text, India blue + saffron accents.
+ * Serif display headings + sans body + a few hand-made touches (tape, sticky note, tricolour strip).
+ */
+
+:root {
+  --bg: #f3eee2;
+  --paper: #f3eee2;
+  --card: #fffdf7;
+  --paper-2: #f0eadc;
+  --paper-3: #e7dfcd;
+  --line: #d8d0be;
+  --line-strong: #b6ab93;
+  --ink: #15241e;
+  --ink-2: #3c4a43;
+  --muted: #6e766c;
+  --blue: #1e4f8f;
+  --blue-soft: #e4ecf6;
+  --blue-line: #b7c9e0;
+  --saffron: #a9560a;
+  --saffron-soft: #fbefdb;
+  --saffron-line: #e6c495;
+  --green: #1c6b45;
+  --green-soft: #e1efe6;
+  --green-line: #a7cdb8;
+  --red: #a5312e;
+  --red-soft: #f8e4e1;
+  --red-line: #e2b4af;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-mono: "Cascadia Mono", "Cascadia Code", Consolas, "SFMono-Regular", "Liberation Mono", monospace;
+  --shadow-card: 0 1px 0 rgba(21, 36, 30, 0.04), 0 10px 24px -20px rgba(21, 36, 30, 0.45);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+    radial-gradient(1100px 500px at 100% -10%, rgba(30, 79, 143, 0.07), transparent 60%),
+    radial-gradient(900px 460px at -5% 0%, rgba(169, 86, 10, 0.07), transparent 55%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+h4,
+.display,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+
+/* Keep big display numbers crisp and modern */
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+::selection {
+  background: rgba(30, 79, 143, 0.22);
+}
+
+code,
+kbd,
+pre {
+  font-family: var(--font-mono);
+}
+
+code {
+  font-size: 0.85em;
+  background: var(--paper-3);
+  border-radius: 3px;
+  padding: 0.08em 0.32em;
+  color: #1c2c25;
+}
+
+/* ------------------------------------------------------------------ */
+/* Cards                                                               */
+/* ------------------------------------------------------------------ */
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-card);
+}
+
+.card-soft {
+  background: #fbf7ee;
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  padding: 0.85rem 0.95rem;
+}
+
+/* A little "editor's note" sticky card for human touches */
+.note {
+  position: relative;
+  background: #fbf1d2;
+  border: 1px solid #e4d3a0;
+  border-radius: 0.35rem;
+  padding: 1.05rem 1.15rem 1.1rem;
+  box-shadow: 2px 3px 0 rgba(21, 36, 30, 0.09);
+  transform: rotate(-0.5deg);
+}
+
+.note::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  width: 86px;
+  height: 20px;
+  margin-left: -43px;
+  background: rgba(190, 172, 128, 0.55);
+  border-left: 1px dashed rgba(120, 104, 66, 0.35);
+  border-right: 1px dashed rgba(120, 104, 66, 0.35);
+  transform: rotate(1.4deg);
+}
+
+/* Small hand-stamped logo mark */
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.03em;
+  background: var(--card);
+  box-shadow: 2px 2px 0 rgba(21, 36, 30, 0.16);
+  transform: rotate(-4deg);
+  flex-shrink: 0;
+}
+
+/* Tricolour hairline used under the navbar / above the footer */
+.tricolour {
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #e07b1f 0%,
+    #e07b1f 33.3%,
+    #f7f1e3 33.3%,
+    #f7f1e3 66.6%,
+    #2e7d4f 66.6%,
+    #2e7d4f 100%
+  );
+}
+
+/* Marker-style highlight for a few words in headlines */
+.marker {
+  background: linear-gradient(transparent 62%, rgba(224, 123, 31, 0.32) 62%);
+  padding: 0 0.08em;
+}
+
+/* Taped photo-print frame for the Kohli photos */
+.venue-art-frame {
+  position: relative;
+  background: #fffdf7;
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  padding: 6px;
+  box-shadow:
+    0 1px 0 rgba(21, 36, 30, 0.05),
+    0 14px 28px -22px rgba(21, 36, 30, 0.6);
+}
+
+.venue-art-frame::before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 26px;
+  width: 74px;
+  height: 19px;
+  background: rgba(190, 172, 128, 0.5);
+  transform: rotate(-2.4deg);
+  z-index: 2;
+  border-left: 1px dashed rgba(120, 104, 66, 0.3);
+  border-right: 1px dashed rgba(120, 104, 66, 0.3);
+}
+
+/* ------------------------------------------------------------------ */
+/* Forms & labels                                                      */
+/* ------------------------------------------------------------------ */
+
+.label {
+  font-size: 0.68rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.input {
+  width: 100%;
+  background: #fffdf8;
+  border: 1px solid var(--line-strong);
+  border-radius: 0.45rem;
+  padding: 0.52rem 0.7rem;
+  color: var(--ink);
+  font-size: 0.9rem;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.input::placeholder {
+  color: #9a9f94;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(30, 79, 143, 0.16);
+}
+
+select.input option {
+  background: #fffdf8;
+  color: var(--ink);
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 22px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--line-strong);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 18px;
+  width: 18px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: var(--blue);
+  border: 2px solid #fffdf8;
+  box-shadow: 0 1px 4px rgba(21, 36, 30, 0.35);
+}
+
+input[type="range"]::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--line-strong);
+}
+
+input[type="range"]::-moz-range-thumb {
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: var(--blue);
+  border: 2px solid #fffdf8;
+  box-shadow: 0 1px 4px rgba(21, 36, 30, 0.35);
+}
+
+input[type="checkbox"] {
+  accent-color: var(--blue);
+  width: 1rem;
+  height: 1rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* Buttons                                                             */
+/* ------------------------------------------------------------------ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 0.45rem;
+  padding: 0.58rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.12s ease, background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--ink);
+  color: #fbf8f0;
+  box-shadow: 2px 2px 0 rgba(21, 36, 30, 0.18);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--blue);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: var(--paper-2);
+  border-color: var(--ink-2);
+}
+
+.btn-danger {
+  background: var(--red-soft);
+  border-color: var(--red-line);
+  color: var(--red);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #f3d3cf;
+}
+
+/* ------------------------------------------------------------------ */
+/* Chips / tags                                                        */
+/* ------------------------------------------------------------------ */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 0.3rem;
+  padding: 0.14rem 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.chip-green {
+  background: var(--green-soft);
+  border-color: var(--green-line);
+  color: var(--green);
+}
+
+.chip-amber {
+  background: var(--saffron-soft);
+  border-color: var(--saffron-line);
+  color: var(--saffron);
+}
+
+.chip-red {
+  background: var(--red-soft);
+  border-color: var(--red-line);
+  color: var(--red);
+}
+
+.chip-blue {
+  background: var(--blue-soft);
+  border-color: var(--blue-line);
+  color: var(--blue);
+}
+
+/* ------------------------------------------------------------------ */
+/* Tables                                                              */
+/* ------------------------------------------------------------------ */
+
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table.data th {
+  text-align: left;
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--muted);
+  padding: 0.55rem 0.65rem;
+  border-bottom: 1.5px solid var(--ink-2);
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+table.data td {
+  padding: 0.56rem 0.65rem;
+  border-bottom: 1px solid rgba(216, 208, 190, 0.75);
+  font-size: 0.84rem;
+  white-space: nowrap;
+}
+
+table.data tbody tr:last-child td {
+  border-bottom: none;
+}
+
+table.data tbody tr:hover {
+  background: rgba(30, 79, 143, 0.045);
+}
+
+table.data tbody tr.clickable {
+  cursor: pointer;
+}
+
+table.data tbody tr.selected {
+  background: var(--blue-soft);
+}
+
+table.data td.num,
+table.data th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* ------------------------------------------------------------------ */
+/* Misc                                                                */
+/* ------------------------------------------------------------------ */
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 999px;
+}
+
+/* Recharts text colours for the light paper theme */
+.recharts-cartesian-axis-tick-value {
+  fill: #5c685f;
+  font-size: 11px;
+}
+
+.recharts-legend-item-text {
+  color: #3c4a43 !important;
+  font-size: 12px;
+}
+
+.recharts-default-tooltip {
+  background: #fffdf7 !important;
+  border: 1px solid var(--line-strong) !important;
+  border-radius: 8px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

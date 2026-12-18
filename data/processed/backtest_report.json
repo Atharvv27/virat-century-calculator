@@ -1,0 +1,519 @@
+{
+  "run_id": 6,
+  "created_at": "2026-12-17T08:40:01.331514",
+  "model_version": "v1.0",
+  "train_window": {
+    "from": "2008-08-18",
+    "to": "2015-06-18"
+  },
+  "test_window": {
+    "from": "2015-06-21",
+    "to": "2026-12-16"
+  },
+  "metrics": {
+    "n_predictions": 280,
+    "observed_rate": 0.21429,
+    "mean_predicted": 0.17512,
+    "brier": 0.171185,
+    "brier_baseline": 0.171998,
+    "brier_skill_score": 0.00473,
+    "log_loss": 0.529312,
+    "log_loss_baseline": 0.532145,
+    "auc": 0.49015,
+    "ece": 0.06954,
+    "coverage_rate": 0.7857,
+    "mean_actual_per_window": 4.286,
+    "mean_predicted_per_window": 3.507
+  },
+  "calibration": [
+    {
+      "bin_low": 0.1124,
+      "bin_high": 0.1449,
+      "count": 35,
+      "mean_pred": 0.1328,
+      "observed_rate": 0.1714
+    },
+    {
+      "bin_low": 0.1449,
+      "bin_high": 0.1553,
+      "count": 35,
+      "mean_pred": 0.1504,
+      "observed_rate": 0.1714
+    },
+    {
+      "bin_low": 0.1558,
+      "bin_high": 0.1654,
+      "count": 35,
+      "mean_pred": 0.161,
+      "observed_rate": 0.1714
+    },
+    {
+      "bin_low": 0.1658,
+      "bin_high": 0.1745,
+      "count": 35,
+      "mean_pred": 0.1711,
+      "observed_rate": 0.4
+    },
+    {
+      "bin_low": 0.1746,
+      "bin_high": 0.1842,
+      "count": 35,
+      "mean_pred": 0.1785,
+      "observed_rate": 0.3143
+    },
+    {
+      "bin_low": 0.1849,
+      "bin_high": 0.1948,
+      "count": 35,
+      "mean_pred": 0.1891,
+      "observed_rate": 0.1714
+    },
+    {
+      "bin_low": 0.1952,
+      "bin_high": 0.2058,
+      "count": 35,
+      "mean_pred": 0.2003,
+      "observed_rate": 0.1429
+    },
+    {
+      "bin_low": 0.2076,
+      "bin_high": 0.2429,
+      "count": 35,
+      "mean_pred": 0.2179,
+      "observed_rate": 0.1714
+    }
+  ],
+  "details": {
+    "coverage": {
+      "cutoffs": 14,
+      "covered": 11,
+      "coverage_rate": 0.7857,
+      "nominal": 0.8,
+      "mean_actual": 4.286,
+      "mean_predicted": 3.507,
+      "rows": [
+        {
+          "cutoff": 150,
+          "train_through": "2015-06-18",
+          "test_from": "2015-06-21",
+          "test_to": "2017-01-22",
+          "actual_centuries": 5,
+          "predicted_mean": 2.871,
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 5.0,
+          "covered": true
+        },
+        {
+          "cutoff": 160,
+          "train_through": "2016-01-17",
+          "test_from": "2016-01-20",
+          "test_to": "2017-07-06",
+          "actual_centuries": 4,
+          "predicted_mean": 3.219,
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 6.0,
+          "covered": true
+        },
+        {
+          "cutoff": 170,
+          "train_through": "2017-01-22",
+          "test_from": "2017-06-04",
+          "test_to": "2017-10-01",
+          "actual_centuries": 3,
+          "predicted_mean": 3.348,
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 6.0,
+          "covered": true
+        },
+        {
+          "cutoff": 180,
+          "train_through": "2017-07-06",
+          "test_from": "2017-08-20",
+          "test_to": "2018-07-12",
+          "actual_centuries": 7,
+          "predicted_mean": 3.237,
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 5.0,
+          "covered": false
+        },
+        {
+          "cutoff": 190,
+          "train_through": "2017-10-01",
+          "test_from": "2017-10-22",
+          "test_to": "2019-01-18",
+          "actual_centuries": 9,
+          "predicted_mean": 3.224,
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 6.0,
+          "covered": false
+        },
+        {
+          "cutoff": 200,
+          "train_through": "2018-07-12",
+          "test_from": "2018-07-14",
+          "test_to": "2019-06-09",
+          "actual_centuries": 6,
+          "predicted_mean": 3.831,
+          "p10": 2.0,
+          "p50": 4.0,
+          "p90": 6.0,
+          "covered": true
+        },
+        {
+          "cutoff": 210,
+          "train_through": "2019-01-18",
+          "test_from": "2019-01-23",
+          "test_to": "2019-12-18",
+          "actual_centuries": 4,
+          "predicted_mean": 3.952,
+          "p10": 2.0,
+          "p50": 4.0,
+          "p90": 6.0,
+          "covered": true
+        },
+        {
+          "cutoff": 220,
+          "train_through": "2019-06-09",
+          "test_from": "2019-06-16",
+          "test_to": "2020-12-02",
+          "actual_centuries": 2,
+          "predicted_mean": 3.784,
+          "p10": 2.0,
+          "p50": 4.0,
+          "p90": 6.0,
+          "covered": true
+        },
+        {
+          "cutoff": 230,
+          "train_through": "2019-12-18",
+          "test_from": "2019-12-22",
+          "test_to": "2022-07-14",
+          "actual_centuries": 0,
+          "predicted_mean": 3.89,
+          "p10": 2.0,
+          "p50": 4.0,
+          "p90": 6.0,
+          "covered": false
+        },
+        {
+          "cutoff": 240,
+          "train_through": "2020-12-02",
+          "test_from": "2021-03-23",
+          "test_to": "2023-01-24",
+          "actual_centuries": 3,
+          "predicted_mean": 3.436,
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 6.0,
+          "covered": true
+        },
+        {
+          "cutoff": 250,
+          "train_through": "2022-07-14",
+          "test_from": "2022-07-17",
+          "test_to": "2023-10-19",
+          "actual_centuries": 5,
+          "predicted_mean": 3.287,
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 5.0,
+          "covered": true
+        },
+        {
+          "cutoff": 260,
+          "train_through": "2023-01-24",
+          "test_from": "2023-03-17",
+          "test_to": "2024-08-07",
+          "actual_centuries": 4,
+          "predicted_mean": 3.688,
+          "p10": 1.0,
+          "p50": 4.0,
+          "p90": 6.0,
+          "covered": true
+        },
+        {
+          "cutoff": 270,
+          "train_through": "2023-10-19",
+          "test_from": "2023-10-22",
+          "test_to": "2025-10-25",
+          "actual_centuries": 3,
+          "predicted_mean": 3.718,
+          "p10": 2.0,
+          "p50": 4.0,
+          "p90": 6.0,
+          "covered": true
+        },
+        {
+          "cutoff": 280,
+          "train_through": "2024-08-07",
+          "test_from": "2025-02-09",
+          "test_to": "2026-09-27",
+          "actual_centuries": 5,
+          "predicted_mean": 3.609,
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 6.0,
+          "covered": true
+        }
+      ]
+    },
+    "ablations": [
+      {
+        "factor": "venue",
+        "brier_without": 0.171528,
+        "brier_full": 0.171185,
+        "delta_brier": 0.000343,
+        "brier_skill_score_without": 0.00273,
+        "helps": true
+      },
+      {
+        "factor": "opposition",
+        "brier_without": 0.170986,
+        "brier_full": 0.171185,
+        "delta_brier": -0.000199,
+        "brier_skill_score_without": 0.00588,
+        "helps": false
+      },
+      {
+        "factor": "pitch",
+        "brier_without": 0.170869,
+        "brier_full": 0.171185,
+        "delta_brier": -0.000316,
+        "brier_skill_score_without": 0.00656,
+        "helps": false
+      },
+      {
+        "factor": "home_away",
+        "brier_without": 0.171294,
+        "brier_full": 0.171185,
+        "delta_brier": 0.000109,
+        "brier_skill_score_without": 0.00409,
+        "helps": true
+      },
+      {
+        "factor": "innings",
+        "brier_without": 0.171137,
+        "brier_full": 0.171185,
+        "delta_brier": -4.8e-05,
+        "brier_skill_score_without": 0.005,
+        "helps": false
+      },
+      {
+        "factor": "day_night",
+        "brier_without": 0.171185,
+        "brier_full": 0.171185,
+        "delta_brier": 0.0,
+        "brier_skill_score_without": 0.00473,
+        "helps": false
+      },
+      {
+        "factor": "form",
+        "brier_without": 0.171966,
+        "brier_full": 0.171185,
+        "delta_brier": 0.000781,
+        "brier_skill_score_without": 0.00019,
+        "helps": true
+      }
+    ],
+    "cutoffs": [
+      {
+        "cutoff": 150,
+        "train_through": "2015-06-18",
+        "test_from": "2015-06-21",
+        "test_to": "2017-01-22",
+        "actual_centuries": 5,
+        "predicted_mean": 2.871,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 5.0,
+        "covered": true
+      },
+      {
+        "cutoff": 160,
+        "train_through": "2016-01-17",
+        "test_from": "2016-01-20",
+        "test_to": "2017-07-06",
+        "actual_centuries": 4,
+        "predicted_mean": 3.219,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 6.0,
+        "covered": true
+      },
+      {
+        "cutoff": 170,
+        "train_through": "2017-01-22",
+        "test_from": "2017-06-04",
+        "test_to": "2017-10-01",
+        "actual_centuries": 3,
+        "predicted_mean": 3.348,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 6.0,
+        "covered": true
+      },
+      {
+        "cutoff": 180,
+        "train_through": "2017-07-06",
+        "test_from": "2017-08-20",
+        "test_to": "2018-07-12",
+        "actual_centuries": 7,
+        "predicted_mean": 3.237,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 5.0,
+        "covered": false
+      },
+      {
+        "cutoff": 190,
+        "train_through": "2017-10-01",
+        "test_from": "2017-10-22",
+        "test_to": "2019-01-18",
+        "actual_centuries": 9,
+        "predicted_mean": 3.224,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 6.0,
+        "covered": false
+      },
+      {
+        "cutoff": 200,
+        "train_through": "2018-07-12",
+        "test_from": "2018-07-14",
+        "test_to": "2019-06-09",
+        "actual_centuries": 6,
+        "predicted_mean": 3.831,
+        "p10": 2.0,
+        "p50": 4.0,
+        "p90": 6.0,
+        "covered": true
+      },
+      {
+        "cutoff": 210,
+        "train_through": "2019-01-18",
+        "test_from": "2019-01-23",
+        "test_to": "2019-12-18",
+        "actual_centuries": 4,
+        "predicted_mean": 3.952,
+        "p10": 2.0,
+        "p50": 4.0,
+        "p90": 6.0,
+        "covered": true
+      },
+      {
+        "cutoff": 220,
+        "train_through": "2019-06-09",
+        "test_from": "2019-06-16",
+        "test_to": "2020-12-02",
+        "actual_centuries": 2,
+        "predicted_mean": 3.784,
+        "p10": 2.0,
+        "p50": 4.0,
+        "p90": 6.0,
+        "covered": true
+      },
+      {
+        "cutoff": 230,
+        "train_through": "2019-12-18",
+        "test_from": "2019-12-22",
+        "test_to": "2022-07-14",
+        "actual_centuries": 0,
+        "predicted_mean": 3.89,
+        "p10": 2.0,
+        "p50": 4.0,
+        "p90": 6.0,
+        "covered": false
+      },
+      {
+        "cutoff": 240,
+        "train_through": "2020-12-02",
+        "test_from": "2021-03-23",
+        "test_to": "2023-01-24",
+        "actual_centuries": 3,
+        "predicted_mean": 3.436,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 6.0,
+        "covered": true
+      },
+      {
+        "cutoff": 250,
+        "train_through": "2022-07-14",
+        "test_from": "2022-07-17",
+        "test_to": "2023-10-19",
+        "actual_centuries": 5,
+        "predicted_mean": 3.287,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 5.0,
+        "covered": true
+      },
+      {
+        "cutoff": 260,
+        "train_through": "2023-01-24",
+        "test_from": "2023-03-17",
+        "test_to": "2024-08-07",
+        "actual_centuries": 4,
+        "predicted_mean": 3.688,
+        "p10": 1.0,
+        "p50": 4.0,
+        "p90": 6.0,
+        "covered": true
+      },
+      {
+        "cutoff": 270,
+        "train_through": "2023-10-19",
+        "test_from": "2023-10-22",
+        "test_to": "2025-10-25",
+        "actual_centuries": 3,
+        "predicted_mean": 3.718,
+        "p10": 2.0,
+        "p50": 4.0,
+        "p90": 6.0,
+        "covered": true
+      },
+      {
+        "cutoff": 280,
+        "train_through": "2024-08-07",
+        "test_from": "2025-02-09",
+        "test_to": "2026-09-27",
+        "actual_centuries": 5,
+        "predicted_mean": 3.609,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 6.0,
+        "covered": true
+      }
+    ],
+    "methodology": {
+      "type": "walk_forward_expanding_window",
+      "min_train_innings": 150,
+      "step_innings": 10,
+      "horizon_innings": 20,
+      "simulations_per_cutoff": 10000,
+      "seed": 12345,
+      "calibration_bins": "equal-count (quantile), 8 bins",
+      "cutoffs": [
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        210,
+        220,
+        230,
+        240,
+        250,
+        260,
+        270,
+        280
+      ]
+    }
+  }
+}

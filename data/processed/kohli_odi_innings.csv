@@ -1,0 +1,309 @@
+id,match_id,match_date,innings_number,innings_state,venue_id,venue_name,venue_city,venue_country,pitch_type,home_away,opposition_id,opposition_name,opposition_short,runs,balls_faced,fours,sixes,is_out,dismissal_type,is_century,is_fifty,is_day_night,day_night_state
+147,343732,2008-08-18,1,batting_first,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,11,Sri Lanka,SL,12,22,1,0,True,lbw,0,0,,unknown
+148,343733,2008-08-20,2,chasing,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,11,Sri Lanka,SL,37,67,6,0,True,caught,0,0,,unknown
+149,343734,2008-08-24,1,batting_first,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,25,38,4,0,True,run out,0,0,,unknown
+151,366341,2008-08-27,1,batting_first,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,54,66,7,0,True,bowled,0,1,,unknown
+150,343736,2008-08-29,2,chasing,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,31,46,3,1,True,lbw,0,0,,unknown
+152,403383,2009-09-14,1,batting_first,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,2,2,0,0,False,not out,0,0,,unknown
+153,415278,2009-09-26,2,chasing,68,SuperSport Park,Centurion,South Africa,pace_bounce,away,2,Pakistan,PAK,16,24,1,0,True,caught,0,0,,unknown
+154,415284,2009-09-30,2,chasing,70,Wanderers Stadium,Johannesburg,South Africa,pace_bounce,away,13,West Indies,WI,79,104,9,2,False,not out,0,1,,unknown
+155,416236,2009-10-25,2,chasing,150,Reliance Stadium,Vadodara,India,batting,home,1,Australia,AUS,30,41,3,0,True,caught,0,0,,unknown
+156,416239,2009-11-02,2,chasing,26,"Punjab Cricket Association Stadium, Mohali",Mohali,India,batting,home,1,Australia,AUS,10,16,1,0,True,caught,0,0,,unknown
+157,430886,2009-12-15,1,batting_first,149,Madhavrao Scindia Cricket Ground,Rajkot,India,batting,home,11,Sri Lanka,SL,27,19,4,0,True,bowled,0,0,,unknown
+158,430887,2009-12-18,1,batting_first,63,Vidarbha Cricket Association Stadium,Nagpur,India,balanced,home,11,Sri Lanka,SL,54,65,7,0,True,lbw,0,1,,unknown
+159,430889,2009-12-24,2,chasing,37,Eden Gardens,Kolkata,India,balanced,home,11,Sri Lanka,SL,107,114,11,1,True,caught,1,1,,unknown
+169,434259,2010-01-05,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,11,Sri Lanka,SL,9,12,1,0,True,caught,0,0,,unknown
+170,434260,2010-01-07,2,chasing,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,91,102,7,0,True,caught and bowled,0,1,,unknown
+171,434262,2010-01-10,2,chasing,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,11,Sri Lanka,SL,71,68,9,0,False,not out,0,1,,unknown
+172,434263,2010-01-11,2,chasing,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,102,95,11,0,False,not out,1,1,,unknown
+173,434264,2010-01-13,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,11,Sri Lanka,SL,2,8,0,0,True,caught,0,0,,unknown
+174,441827,2010-02-21,1,batting_first,163,Sawai Mansingh Stadium,Jaipur,India,balanced,home,9,South Africa,SA,31,46,1,0,True,caught,0,0,,unknown
+175,441829,2010-02-27,2,chasing,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,9,South Africa,SA,57,71,4,1,True,caught,0,1,,unknown
+176,452147,2010-05-30,2,chasing,40,Queens Sports Club,Bulawayo,Zimbabwe,balanced,away,11,Sri Lanka,SL,82,92,4,0,True,caught,0,1,,unknown
+177,452149,2010-06-03,1,batting_first,8,Harare Sports Club,Harare,Zimbabwe,balanced,away,6,Zimbabwe,ZIM,18,29,1,0,True,caught,0,0,,unknown
+178,452150,2010-06-05,1,batting_first,8,Harare Sports Club,Harare,Zimbabwe,balanced,away,11,Sri Lanka,SL,68,95,5,0,True,caught,0,1,,unknown
+179,455232,2010-06-16,2,chasing,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,8,Bangladesh,BAN,11,22,0,0,True,stumped,0,0,,unknown
+180,455234,2010-06-19,2,chasing,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,2,Pakistan,PAK,18,27,1,0,True,bowled,0,0,,unknown
+181,455236,2010-06-22,1,batting_first,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,11,Sri Lanka,SL,10,14,1,0,True,caught,0,0,,unknown
+182,455237,2010-06-24,1,batting_first,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,11,Sri Lanka,SL,28,34,4,0,True,caught,0,0,,unknown
+183,456663,2010-08-16,2,chasing,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,11,Sri Lanka,SL,0,3,0,0,True,caught,0,0,,unknown
+184,456665,2010-08-25,1,batting_first,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,3,New Zealand,NZ,8,16,1,0,True,caught,0,0,,unknown
+185,456668,2010-08-28,2,chasing,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,11,Sri Lanka,SL,37,57,5,0,True,caught,0,0,,unknown
+191,464529,2010-10-20,2,chasing,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,1,Australia,AUS,118,121,11,1,True,caught,1,1,,unknown
+192,467883,2010-11-28,1,batting_first,171,Nehru Stadium (Guwahati),Guwahati,India,batting,home,3,New Zealand,NZ,105,104,10,0,True,caught,1,1,,unknown
+193,467884,2010-12-01,2,chasing,163,Sawai Mansingh Stadium,Jaipur,India,balanced,home,3,New Zealand,NZ,64,73,8,0,True,caught,0,1,,unknown
+194,467885,2010-12-04,2,chasing,150,Reliance Stadium,Vadodara,India,batting,home,3,New Zealand,NZ,63,70,6,2,False,not out,0,1,,unknown
+195,467886,2010-12-07,2,chasing,62,M Chinnaswamy Stadium,Bengaluru,India,batting,home,3,New Zealand,NZ,0,2,0,0,True,caught,0,0,,unknown
+196,467887,2010-12-10,2,chasing,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,3,New Zealand,NZ,2,8,0,0,True,caught,0,0,,unknown
+186,463150,2011-01-12,2,chasing,67,Kingsmead,Durban,South Africa,pace_bounce,away,9,South Africa,SA,54,70,2,1,True,caught,0,1,,unknown
+187,463151,2011-01-15,1,batting_first,70,Wanderers Stadium,Johannesburg,South Africa,pace_bounce,away,9,South Africa,SA,22,34,1,0,True,run out,0,0,,unknown
+188,463152,2011-01-18,2,chasing,69,Newlands,Cape Town,South Africa,balanced,away,9,South Africa,SA,28,41,5,0,True,caught,0,0,,unknown
+189,463153,2011-01-21,2,chasing,71,St George's Park,Port Elizabeth,South Africa,balanced,away,9,South Africa,SA,87,92,7,2,False,not out,0,1,,unknown
+190,463154,2011-01-23,2,chasing,68,SuperSport Park,Centurion,South Africa,pace_bounce,away,9,South Africa,SA,2,6,0,0,True,caught,0,0,,unknown
+160,433558,2011-02-19,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,100,83,8,2,False,not out,1,1,,unknown
+161,433568,2011-02-27,1,batting_first,62,M Chinnaswamy Stadium,Bengaluru,India,batting,home,10,England,ENG,8,5,1,0,True,bowled,0,0,,unknown
+162,433578,2011-03-06,2,chasing,62,M Chinnaswamy Stadium,Bengaluru,India,batting,home,14,Ireland,IRE,34,53,3,0,True,run out,0,0,,unknown
+163,433582,2011-03-09,2,chasing,25,Arun Jaitley Stadium,Delhi,India,balanced,home,20,Netherlands,NED,12,20,2,0,True,bowled,0,0,,unknown
+164,433586,2011-03-12,1,batting_first,63,Vidarbha Cricket Association Stadium,Nagpur,India,balanced,home,9,South Africa,SA,1,3,0,0,True,caught and bowled,0,0,,unknown
+165,433599,2011-03-20,1,batting_first,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,13,West Indies,WI,59,76,5,0,True,bowled,0,1,,unknown
+166,433601,2011-03-24,2,chasing,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,1,Australia,AUS,24,33,1,0,True,caught,0,0,,unknown
+167,433605,2011-03-30,1,batting_first,26,"Punjab Cricket Association Stadium, Mohali",Mohali,India,batting,home,2,Pakistan,PAK,9,21,0,0,True,caught,0,0,,unknown
+168,433606,2011-04-02,2,chasing,65,Wankhede Stadium,Mumbai,India,batting,home,11,Sri Lanka,SL,35,49,4,0,True,caught and bowled,0,0,,unknown
+202,489221,2011-06-06,2,chasing,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,13,West Indies,WI,2,8,0,0,True,caught,0,0,,unknown
+203,489222,2011-06-08,2,chasing,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,13,West Indies,WI,81,103,6,1,True,caught,0,1,,unknown
+204,489223,2011-06-11,2,chasing,18,Sir Vivian Richards Stadium,North Sound,West Indies,balanced,away,13,West Indies,WI,0,1,0,0,True,lbw,0,0,,unknown
+205,489224,2011-06-13,2,chasing,18,Sir Vivian Richards Stadium,North Sound,West Indies,balanced,away,13,West Indies,WI,22,33,1,0,True,stumped,0,0,,unknown
+206,489225,2011-06-16,1,batting_first,51,Sabina Park,Kingston,West Indies,pace_bounce,away,13,West Indies,WI,94,104,10,0,True,run out,0,1,,unknown
+197,474477,2011-09-03,1,batting_first,64,Riverside Ground,Chester-le-Street,England,balanced,away,10,England,ENG,55,73,4,0,True,bowled,0,1,,unknown
+198,474478,2011-09-06,1,batting_first,30,The Rose Bowl,Southampton,England,balanced,away,10,England,ENG,9,9,0,0,True,caught,0,0,,unknown
+199,474479,2011-09-09,1,batting_first,14,The Oval,London,England,batting,away,10,England,ENG,7,18,0,0,True,caught,0,0,,unknown
+200,474480,2011-09-11,1,batting_first,21,Lord's,London,England,balanced,away,10,England,ENG,16,36,1,0,True,caught,0,0,,unknown
+201,474481,2011-09-16,1,batting_first,16,Sophia Gardens,Cardiff,England,balanced,away,10,England,ENG,107,93,9,1,True,hit wicket,1,1,,unknown
+215,521218,2011-10-14,1,batting_first,87,Rajiv Gandhi International Stadium,Hyderabad,India,batting,home,10,England,ENG,37,63,0,0,True,caught,0,0,,unknown
+216,521219,2011-10-17,2,chasing,25,Arun Jaitley Stadium,Delhi,India,balanced,home,10,England,ENG,112,98,16,0,False,not out,1,1,,unknown
+217,521220,2011-10-20,2,chasing,26,"Punjab Cricket Association Stadium, Mohali",Mohali,India,batting,home,10,England,ENG,35,30,5,0,True,lbw,0,0,,unknown
+218,521221,2011-10-23,2,chasing,65,Wankhede Stadium,Mumbai,India,batting,home,10,England,ENG,86,99,11,0,False,not out,0,1,,unknown
+219,521222,2011-10-25,1,batting_first,37,Eden Gardens,Kolkata,India,balanced,home,10,England,ENG,0,5,0,0,True,bowled,0,0,,unknown
+223,536929,2011-11-29,2,chasing,36,Barabati Stadium,Cuttack,India,balanced,home,13,West Indies,WI,3,6,0,0,True,bowled,0,0,,unknown
+224,536930,2011-12-02,2,chasing,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,13,West Indies,WI,117,123,14,0,True,caught,1,1,,unknown
+225,536931,2011-12-05,2,chasing,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,13,West Indies,WI,20,30,3,0,True,lbw,0,0,,unknown
+226,536932,2011-12-08,1,batting_first,61,Holkar Cricket Stadium,Indore,India,batting,home,13,West Indies,WI,23,11,3,0,False,not out,0,0,,unknown
+227,536933,2011-12-11,1,batting_first,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,13,West Indies,WI,80,85,5,0,True,caught,0,1,,unknown
+207,518956,2012-02-05,2,chasing,2,Melbourne Cricket Ground (MCG),Melbourne,Australia,balanced,away,1,Australia,AUS,31,34,3,0,True,caught,0,0,,unknown
+208,518957,2012-02-08,2,chasing,3,WACA Ground,Perth,Australia,pace_bounce,away,11,Sri Lanka,SL,77,94,8,1,True,run out,0,1,,unknown
+209,518959,2012-02-12,2,chasing,5,Adelaide Oval,Adelaide,Australia,batting,away,1,Australia,AUS,18,28,1,0,True,caught,0,0,,unknown
+210,518960,2012-02-14,2,chasing,5,Adelaide Oval,Adelaide,Australia,batting,away,11,Sri Lanka,SL,15,25,1,0,True,lbw,0,0,,unknown
+211,518962,2012-02-19,2,chasing,1,Brisbane Cricket Ground (The Gabba),Brisbane,Australia,pace_bounce,away,1,Australia,AUS,12,25,0,0,True,caught,0,0,,unknown
+212,518963,2012-02-21,2,chasing,1,Brisbane Cricket Ground (The Gabba),Brisbane,Australia,pace_bounce,away,11,Sri Lanka,SL,66,83,2,0,True,caught,0,1,,unknown
+213,518965,2012-02-26,2,chasing,4,Sydney Cricket Ground (SCG),Sydney,Australia,balanced,away,1,Australia,AUS,21,27,2,0,True,caught,0,0,,unknown
+214,518966,2012-02-28,2,chasing,76,Bellerive Oval,Hobart,Australia,balanced,away,11,Sri Lanka,SL,133,86,16,2,False,not out,1,1,,unknown
+220,535795,2012-03-13,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,11,Sri Lanka,SL,108,120,7,0,True,caught,1,1,,unknown
+221,535797,2012-03-16,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,66,82,5,0,True,bowled,0,1,,unknown
+222,535798,2012-03-18,2,chasing,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,2,Pakistan,PAK,183,148,22,2,True,caught,1,1,,unknown
+228,564781,2012-07-21,1,batting_first,53,Mahinda Rajapaksa International Cricket Stadium,Hambantota,Sri Lanka,balanced,away,11,Sri Lanka,SL,106,113,9,0,True,caught,1,1,,unknown
+229,564782,2012-07-24,1,batting_first,53,Mahinda Rajapaksa International Cricket Stadium,Hambantota,Sri Lanka,balanced,away,11,Sri Lanka,SL,1,5,0,0,True,caught,0,0,,unknown
+230,564783,2012-07-28,2,chasing,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,38,65,2,0,True,caught and bowled,0,0,,unknown
+231,564784,2012-07-31,2,chasing,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,128,119,12,2,False,not out,1,1,,unknown
+232,564785,2012-08-04,1,batting_first,54,Pallekele International Cricket Stadium,Kandy,Sri Lanka,balanced,away,11,Sri Lanka,SL,23,35,2,0,True,lbw,0,0,,unknown
+243,589308,2012-12-30,1,batting_first,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,2,Pakistan,PAK,0,5,0,0,True,bowled,0,0,,unknown
+244,589309,2013-01-03,2,chasing,37,Eden Gardens,Kolkata,India,balanced,home,2,Pakistan,PAK,6,9,1,0,True,caught,0,0,,unknown
+245,589310,2013-01-06,1,batting_first,25,Arun Jaitley Stadium,Delhi,India,balanced,home,2,Pakistan,PAK,7,17,1,0,True,caught,0,0,,unknown
+233,565812,2013-01-11,2,chasing,93,Saurashtra Cricket Association Stadium,Rajkot,India,batting,home,10,England,ENG,15,22,1,0,True,caught,0,0,,unknown
+234,565813,2013-01-15,1,batting_first,169,Nehru Stadium (Kochi),Kochi,India,batting,home,10,England,ENG,37,54,1,1,True,caught,0,0,,unknown
+235,565814,2013-01-19,2,chasing,27,JSCA International Stadium,Ranchi,India,balanced,home,10,England,ENG,77,79,9,2,False,not out,0,1,,unknown
+236,565815,2013-01-23,2,chasing,26,"Punjab Cricket Association Stadium, Mohali",Mohali,India,batting,home,10,England,ENG,26,33,3,0,True,caught and bowled,0,0,,unknown
+237,565816,2013-01-27,1,batting_first,24,HPCA Stadium,Dharamsala,India,pace_bounce,home,10,England,ENG,0,1,0,0,True,caught,0,0,,unknown
+240,578614,2013-06-06,1,batting_first,16,Sophia Gardens,Cardiff,England,balanced,away,9,South Africa,SA,31,41,2,0,True,caught,0,0,,unknown
+241,578619,2013-06-11,2,chasing,14,The Oval,London,England,batting,away,13,West Indies,WI,22,18,4,0,True,bowled,0,0,,unknown
+242,578623,2013-06-15,2,chasing,15,Edgbaston,Birmingham,England,batting,away,2,Pakistan,PAK,22,27,3,0,False,not out,0,0,,unknown
+238,566947,2013-06-20,2,chasing,16,Sophia Gardens,Cardiff,England,balanced,away,11,Sri Lanka,SL,58,64,4,1,False,not out,0,1,,unknown
+239,566948,2013-06-23,1,batting_first,15,Edgbaston,Birmingham,England,batting,away,10,England,ENG,43,34,4,1,True,caught,0,0,,unknown
+246,597924,2013-06-30,1,batting_first,51,Sabina Park,Kingston,West Indies,pace_bounce,away,13,West Indies,WI,11,21,0,1,True,caught,0,0,,unknown
+247,597925,2013-07-02,2,chasing,51,Sabina Park,Kingston,West Indies,pace_bounce,away,11,Sri Lanka,SL,2,5,0,0,True,caught,0,0,,unknown
+248,597926,2013-07-05,1,batting_first,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,13,West Indies,WI,102,83,13,2,True,caught,1,1,,unknown
+249,597928,2013-07-09,1,batting_first,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,11,Sri Lanka,SL,31,52,4,0,True,lbw,0,0,,unknown
+250,597929,2013-07-11,2,chasing,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,11,Sri Lanka,SL,2,5,0,0,True,caught,0,0,,unknown
+251,643665,2013-07-24,2,chasing,8,Harare Sports Club,Harare,Zimbabwe,balanced,away,6,Zimbabwe,ZIM,115,108,13,1,True,caught,1,1,,unknown
+252,643667,2013-07-26,1,batting_first,8,Harare Sports Club,Harare,Zimbabwe,balanced,away,6,Zimbabwe,ZIM,14,18,3,0,True,caught,0,0,,unknown
+253,643669,2013-07-28,2,chasing,8,Harare Sports Club,Harare,Zimbabwe,balanced,away,6,Zimbabwe,ZIM,68,88,5,1,False,not out,0,1,,unknown
+254,647249,2013-10-13,2,chasing,35,MCA Stadium,Pune,India,batting,home,1,Australia,AUS,61,85,6,0,True,lbw,0,1,,unknown
+255,647251,2013-10-16,2,chasing,163,Sawai Mansingh Stadium,Jaipur,India,balanced,home,1,Australia,AUS,100,52,8,7,False,not out,1,1,,unknown
+256,647253,2013-10-19,1,batting_first,26,"Punjab Cricket Association Stadium, Mohali",Mohali,India,batting,home,1,Australia,AUS,68,73,9,0,True,caught,0,1,,unknown
+257,647259,2013-10-30,2,chasing,63,Vidarbha Cricket Association Stadium,Nagpur,India,balanced,home,1,Australia,AUS,115,66,18,1,False,not out,1,1,,unknown
+258,647261,2013-11-02,1,batting_first,62,M Chinnaswamy Stadium,Bengaluru,India,batting,home,1,Australia,AUS,0,3,0,0,True,run out,0,0,,unknown
+278,676529,2013-11-21,2,chasing,169,Nehru Stadium (Kochi),Kochi,India,batting,home,13,West Indies,WI,86,84,9,2,True,caught,0,1,,unknown
+279,676531,2013-11-24,1,batting_first,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,13,West Indies,WI,99,100,9,0,True,caught,0,1,,unknown
+280,676533,2013-11-27,2,chasing,66,Green Park,Kanpur,India,balanced,home,13,West Indies,WI,19,18,3,0,True,caught,0,0,,unknown
+259,648651,2013-12-05,2,chasing,70,Wanderers Stadium,Johannesburg,South Africa,pace_bounce,away,9,South Africa,SA,31,35,5,0,True,caught,0,0,,unknown
+260,648653,2013-12-08,2,chasing,67,Kingsmead,Durban,South Africa,pace_bounce,away,9,South Africa,SA,0,5,0,0,True,caught,0,0,,unknown
+269,667641,2014-01-19,2,chasing,80,McLean Park,Napier,New Zealand,batting,away,3,New Zealand,NZ,123,111,11,2,True,caught,1,1,,unknown
+270,667643,2014-01-22,2,chasing,12,Seddon Park,Hamilton,New Zealand,balanced,away,3,New Zealand,NZ,78,65,7,2,True,caught,0,1,,unknown
+271,667645,2014-01-25,2,chasing,11,Eden Park,Auckland,New Zealand,batting,away,3,New Zealand,NZ,6,20,1,0,True,caught,0,0,,unknown
+272,667647,2014-01-28,1,batting_first,12,Seddon Park,Hamilton,New Zealand,balanced,away,3,New Zealand,NZ,2,10,0,0,True,caught,0,0,,unknown
+273,667649,2014-01-31,2,chasing,13,Westpac Stadium (Sky Stadium),Wellington,New Zealand,balanced,away,3,New Zealand,NZ,82,78,7,3,True,caught,0,1,,unknown
+281,710293,2014-02-26,2,chasing,187,Khan Shaheb Osman Ali Stadium,Fatullah,Bangladesh,balanced,away,8,Bangladesh,BAN,136,122,16,2,True,bowled,1,1,,unknown
+282,710297,2014-02-28,1,batting_first,187,Khan Shaheb Osman Ali Stadium,Fatullah,Bangladesh,balanced,away,11,Sri Lanka,SL,48,51,4,1,True,bowled,0,0,,unknown
+283,710301,2014-03-02,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,2,Pakistan,PAK,5,11,0,0,True,caught,0,0,,unknown
+274,667723,2014-08-27,1,batting_first,16,Sophia Gardens,Cardiff,England,balanced,away,10,England,ENG,0,3,0,0,True,caught,0,0,,unknown
+275,667725,2014-08-30,2,chasing,32,Trent Bridge,Nottingham,England,batting,away,10,England,ENG,40,50,2,1,True,caught,0,0,,unknown
+276,667727,2014-09-02,2,chasing,15,Edgbaston,Birmingham,England,batting,away,10,England,ENG,1,3,0,0,False,not out,0,0,,unknown
+277,667729,2014-09-05,2,chasing,29,Headingley,Leeds,England,pace_bounce,away,10,England,ENG,13,21,2,0,True,caught,0,0,,unknown
+288,770121,2014-10-08,2,chasing,169,Nehru Stadium (Kochi),Kochi,India,batting,home,13,West Indies,WI,2,5,0,0,True,caught,0,0,,unknown
+289,770123,2014-10-11,1,batting_first,25,Arun Jaitley Stadium,Delhi,India,balanced,home,13,West Indies,WI,62,78,5,0,True,caught,0,1,,unknown
+290,770127,2014-10-17,1,batting_first,24,HPCA Stadium,Dharamsala,India,pace_bounce,home,13,West Indies,WI,127,114,13,3,True,run out,1,1,,unknown
+291,792289,2014-11-02,1,batting_first,36,Barabati Stadium,Cuttack,India,balanced,home,11,Sri Lanka,SL,22,21,2,0,True,caught,0,0,,unknown
+292,792291,2014-11-06,2,chasing,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,11,Sri Lanka,SL,49,44,2,2,True,caught,0,0,,unknown
+293,792293,2014-11-09,2,chasing,87,Rajiv Gandhi International Stadium,Hyderabad,India,batting,home,11,Sri Lanka,SL,53,61,4,1,True,caught,0,1,,unknown
+294,792295,2014-11-13,1,batting_first,37,Eden Gardens,Kolkata,India,balanced,home,11,Sri Lanka,SL,66,64,6,0,True,run out,0,1,,unknown
+295,792297,2014-11-16,2,chasing,27,JSCA International Stadium,Ranchi,India,balanced,home,11,Sri Lanka,SL,139,126,12,3,False,not out,1,1,,unknown
+284,754749,2015-01-18,1,batting_first,2,Melbourne Cricket Ground (MCG),Melbourne,Australia,balanced,away,1,Australia,AUS,9,16,0,0,True,caught,0,0,,unknown
+285,754753,2015-01-20,1,batting_first,1,Brisbane Cricket Ground (The Gabba),Brisbane,Australia,pace_bounce,away,10,England,ENG,4,8,0,0,True,caught,0,0,,unknown
+286,754757,2015-01-26,1,batting_first,4,Sydney Cricket Ground (SCG),Sydney,Australia,balanced,away,1,Australia,AUS,3,9,0,0,False,not out,0,0,,unknown
+287,754759,2015-01-30,1,batting_first,3,WACA Ground,Perth,Australia,pace_bounce,away,10,England,ENG,8,19,0,0,True,caught,0,0,,unknown
+261,656405,2015-02-15,1,batting_first,5,Adelaide Oval,Adelaide,Australia,batting,away,2,Pakistan,PAK,107,126,8,0,True,caught,1,1,,unknown
+262,656423,2015-02-22,1,batting_first,2,Melbourne Cricket Ground (MCG),Melbourne,Australia,balanced,away,9,South Africa,SA,46,60,3,0,True,caught,0,0,,unknown
+263,656439,2015-02-28,2,chasing,3,WACA Ground,Perth,Australia,pace_bounce,away,15,United Arab Emirates,UAE,33,41,5,0,False,not out,0,0,,unknown
+264,656453,2015-03-06,2,chasing,3,WACA Ground,Perth,Australia,pace_bounce,away,13,West Indies,WI,33,36,5,0,True,caught,0,0,,unknown
+265,656465,2015-03-10,2,chasing,12,Seddon Park,Hamilton,New Zealand,balanced,away,14,Ireland,IRE,44,42,4,1,False,not out,0,0,,unknown
+266,656475,2015-03-14,2,chasing,11,Eden Park,Auckland,New Zealand,batting,away,6,Zimbabwe,ZIM,38,48,4,0,True,bowled,0,0,,unknown
+267,656485,2015-03-19,1,batting_first,2,Melbourne Cricket Ground (MCG),Melbourne,Australia,balanced,away,8,Bangladesh,BAN,3,8,0,0,True,caught,0,0,,unknown
+268,656493,2015-03-26,2,chasing,4,Sydney Cricket Ground (SCG),Sydney,Australia,balanced,away,1,Australia,AUS,1,13,0,0,True,caught,0,0,,unknown
+296,870731,2015-06-18,2,chasing,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,1,4,0,0,True,caught,0,0,,unknown
+297,870733,2015-06-21,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,23,27,3,1,True,lbw,0,0,,unknown
+298,870735,2015-06-24,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,25,35,1,0,True,bowled,0,0,,unknown
+304,903593,2015-10-11,2,chasing,66,Green Park,Kanpur,India,balanced,home,9,South Africa,SA,11,18,0,0,True,caught,0,0,,unknown
+305,903595,2015-10-14,1,batting_first,61,Holkar Cricket Stadium,Indore,India,batting,home,9,South Africa,SA,12,18,0,0,True,run out,0,0,,unknown
+306,903597,2015-10-18,2,chasing,93,Saurashtra Cricket Association Stadium,Rajkot,India,batting,home,9,South Africa,SA,77,99,5,0,True,caught,0,1,,unknown
+307,903599,2015-10-22,1,batting_first,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,9,South Africa,SA,138,140,6,5,True,caught,1,1,,unknown
+308,903601,2015-10-25,2,chasing,65,Wankhede Stadium,Mumbai,India,batting,home,9,South Africa,SA,7,6,0,1,True,caught,0,0,,unknown
+299,895807,2016-01-12,1,batting_first,3,WACA Ground,Perth,Australia,pace_bounce,away,1,Australia,AUS,91,97,9,1,True,caught,0,1,,unknown
+300,895809,2016-01-15,1,batting_first,1,Brisbane Cricket Ground (The Gabba),Brisbane,Australia,pace_bounce,away,1,Australia,AUS,59,67,4,0,True,run out,0,1,,unknown
+301,895811,2016-01-17,1,batting_first,2,Melbourne Cricket Ground (MCG),Melbourne,Australia,balanced,away,1,Australia,AUS,117,117,7,2,True,caught,1,1,,unknown
+302,895813,2016-01-20,2,chasing,6,Manuka Oval,Canberra,Australia,batting,away,1,Australia,AUS,106,92,11,1,True,caught,1,1,,unknown
+303,895815,2016-01-23,2,chasing,4,Sydney Cricket Ground (SCG),Sydney,Australia,balanced,away,1,Australia,AUS,8,11,1,0,True,caught,0,0,,unknown
+6,1030219,2016-10-16,2,chasing,24,HPCA Stadium,Dharamsala,India,pace_bounce,home,3,New Zealand,NZ,85,81,9,1,False,not out,0,1,,unknown
+7,1030221,2016-10-20,2,chasing,25,Arun Jaitley Stadium,Delhi,India,balanced,home,3,New Zealand,NZ,9,13,1,0,True,caught,0,0,,unknown
+8,1030223,2016-10-23,2,chasing,26,"Punjab Cricket Association Stadium, Mohali",Mohali,India,batting,home,3,New Zealand,NZ,154,134,16,1,False,not out,1,1,,unknown
+9,1030225,2016-10-26,2,chasing,27,JSCA International Stadium,Ranchi,India,balanced,home,3,New Zealand,NZ,45,51,2,1,True,caught,0,0,,unknown
+10,1030227,2016-10-29,1,batting_first,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,3,New Zealand,NZ,65,76,2,1,True,caught,0,1,,unknown
+11,1034819,2017-01-15,2,chasing,35,MCA Stadium,Pune,India,batting,home,10,England,ENG,122,105,8,5,True,caught,1,1,,unknown
+12,1034821,2017-01-19,1,batting_first,36,Barabati Stadium,Cuttack,India,balanced,home,10,England,ENG,8,5,2,0,True,caught,0,0,,unknown
+13,1034823,2017-01-22,2,chasing,37,Eden Gardens,Kolkata,India,balanced,home,10,England,ENG,55,63,8,0,True,caught,0,1,,unknown
+1,1022353,2017-06-04,1,batting_first,15,Edgbaston,Birmingham,England,batting,away,2,Pakistan,PAK,81,68,6,3,False,not out,0,1,,unknown
+2,1022361,2017-06-08,1,batting_first,14,The Oval,London,England,batting,away,11,Sri Lanka,SL,0,5,0,0,True,caught,0,0,,unknown
+3,1022367,2017-06-11,2,chasing,14,The Oval,London,England,batting,away,9,South Africa,SA,76,101,7,1,False,not out,0,1,,unknown
+4,1022373,2017-06-15,2,chasing,15,Edgbaston,Birmingham,England,batting,away,8,Bangladesh,BAN,96,78,13,0,False,not out,0,1,,unknown
+5,1022375,2017-06-18,2,chasing,14,The Oval,London,England,batting,away,2,Pakistan,PAK,5,9,0,0,True,caught,0,0,,unknown
+14,1098206,2017-06-23,1,batting_first,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,13,West Indies,WI,32,47,1,0,False,not out,0,0,,unknown
+15,1098207,2017-06-25,1,batting_first,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,13,West Indies,WI,87,66,4,4,True,caught,0,1,,unknown
+16,1098208,2017-06-30,1,batting_first,18,Sir Vivian Richards Stadium,North Sound,West Indies,balanced,away,13,West Indies,WI,11,22,2,0,True,caught,0,0,,unknown
+17,1098209,2017-07-02,2,chasing,18,Sir Vivian Richards Stadium,North Sound,West Indies,balanced,away,13,West Indies,WI,3,12,0,0,True,caught,0,0,,unknown
+18,1098210,2017-07-06,2,chasing,51,Sabina Park,Kingston,West Indies,pace_bounce,away,13,West Indies,WI,111,115,12,2,False,not out,1,1,,unknown
+19,1109605,2017-08-20,2,chasing,48,Rangiri Dambulla International Stadium,Dambulla,Sri Lanka,balanced,away,11,Sri Lanka,SL,82,70,10,1,False,not out,0,1,,unknown
+20,1109606,2017-08-24,2,chasing,54,Pallekele International Cricket Stadium,Kandy,Sri Lanka,balanced,away,11,Sri Lanka,SL,4,2,1,0,True,bowled,0,0,,unknown
+21,1109607,2017-08-27,2,chasing,54,Pallekele International Cricket Stadium,Kandy,Sri Lanka,balanced,away,11,Sri Lanka,SL,3,11,0,0,True,caught,0,0,,unknown
+22,1109608,2017-08-31,1,batting_first,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,131,96,17,2,True,caught,1,1,,unknown
+23,1109609,2017-09-03,2,chasing,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,110,116,9,0,False,not out,1,1,,unknown
+24,1119496,2017-09-17,1,batting_first,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,1,Australia,AUS,0,4,0,0,True,caught,0,0,,unknown
+25,1119497,2017-09-21,1,batting_first,37,Eden Gardens,Kolkata,India,balanced,home,1,Australia,AUS,92,107,8,0,True,bowled,0,1,,unknown
+26,1119498,2017-09-24,2,chasing,61,Holkar Cricket Stadium,Indore,India,batting,home,1,Australia,AUS,28,35,2,0,True,caught,0,0,,unknown
+27,1119499,2017-09-28,2,chasing,62,M Chinnaswamy Stadium,Bengaluru,India,batting,home,1,Australia,AUS,21,21,3,0,True,bowled,0,0,,unknown
+28,1119500,2017-10-01,2,chasing,63,Vidarbha Cricket Association Stadium,Nagpur,India,balanced,home,1,Australia,AUS,39,55,2,0,True,caught,0,0,,unknown
+32,1120090,2017-10-22,1,batting_first,65,Wankhede Stadium,Mumbai,India,batting,home,3,New Zealand,NZ,121,125,9,2,True,caught,1,1,,unknown
+33,1120091,2017-10-25,2,chasing,35,MCA Stadium,Pune,India,batting,home,3,New Zealand,NZ,29,29,3,1,True,caught,0,0,,unknown
+34,1120092,2017-10-29,1,batting_first,66,Green Park,Kanpur,India,balanced,home,3,New Zealand,NZ,113,106,9,1,True,caught,1,1,,unknown
+35,1122279,2018-02-01,2,chasing,67,Kingsmead,Durban,South Africa,pace_bounce,away,9,South Africa,SA,112,119,10,0,True,caught,1,1,,unknown
+36,1122280,2018-02-04,2,chasing,68,SuperSport Park,Centurion,South Africa,pace_bounce,away,9,South Africa,SA,46,50,4,1,False,not out,0,0,,unknown
+37,1122281,2018-02-07,1,batting_first,69,Newlands,Cape Town,South Africa,balanced,away,9,South Africa,SA,160,159,12,2,False,not out,1,1,,unknown
+38,1122282,2018-02-10,1,batting_first,70,Wanderers Stadium,Johannesburg,South Africa,pace_bounce,away,9,South Africa,SA,75,83,7,1,True,caught,0,1,,unknown
+39,1122283,2018-02-13,1,batting_first,71,St George's Park,Port Elizabeth,South Africa,balanced,away,9,South Africa,SA,36,54,2,0,True,run out,0,0,,unknown
+40,1122284,2018-02-16,2,chasing,68,SuperSport Park,Centurion,South Africa,pace_bounce,away,9,South Africa,SA,129,96,19,2,False,not out,1,1,,unknown
+29,1119546,2018-07-12,2,chasing,32,Trent Bridge,Nottingham,England,batting,away,10,England,ENG,75,82,7,0,True,stumped,0,1,,unknown
+30,1119547,2018-07-14,2,chasing,21,Lord's,London,England,balanced,away,10,England,ENG,45,56,2,0,True,lbw,0,0,,unknown
+31,1119548,2018-07-17,1,batting_first,29,Headingley,Leeds,England,pace_bounce,away,10,England,ENG,71,72,8,0,True,bowled,0,1,,unknown
+55,1157754,2018-10-21,2,chasing,82,Barsapara Cricket Stadium,Guwahati,India,batting,home,13,West Indies,WI,140,107,21,2,True,stumped,1,1,,unknown
+56,1157755,2018-10-24,1,batting_first,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,13,West Indies,WI,157,129,13,4,False,not out,1,1,,unknown
+57,1157756,2018-10-27,2,chasing,35,MCA Stadium,Pune,India,batting,home,13,West Indies,WI,107,119,10,1,True,bowled,1,1,,unknown
+58,1157757,2018-10-29,1,batting_first,83,Brabourne Stadium,Mumbai,India,batting,home,13,West Indies,WI,16,17,2,0,True,caught,0,0,,unknown
+59,1157758,2018-11-01,2,chasing,84,Greenfield International Stadium,Thiruvananthapuram,India,batting,home,13,West Indies,WI,33,29,6,0,False,not out,0,0,,unknown
+49,1144997,2019-01-12,2,chasing,4,Sydney Cricket Ground (SCG),Sydney,Australia,balanced,away,1,Australia,AUS,3,8,0,0,True,caught,0,0,,unknown
+50,1144998,2019-01-15,2,chasing,5,Adelaide Oval,Adelaide,Australia,batting,away,1,Australia,AUS,104,112,5,2,True,caught,1,1,,unknown
+51,1144999,2019-01-18,2,chasing,2,Melbourne Cricket Ground (MCG),Melbourne,Australia,balanced,away,1,Australia,AUS,46,62,3,0,True,caught,0,0,,unknown
+52,1153691,2019-01-23,2,chasing,80,McLean Park,Napier,New Zealand,batting,away,3,New Zealand,NZ,45,59,3,0,True,caught,0,0,,unknown
+53,1153692,2019-01-26,1,batting_first,56,Bay Oval,Mount Maunganui,New Zealand,batting,away,3,New Zealand,NZ,43,45,5,0,True,caught,0,0,,unknown
+54,1153693,2019-01-28,2,chasing,56,Bay Oval,Mount Maunganui,New Zealand,batting,away,3,New Zealand,NZ,60,74,6,1,True,caught,0,1,,unknown
+60,1168242,2019-03-02,2,chasing,87,Rajiv Gandhi International Stadium,Hyderabad,India,batting,home,1,Australia,AUS,44,45,6,1,True,lbw,0,0,,unknown
+61,1168243,2019-03-05,1,batting_first,63,Vidarbha Cricket Association Stadium,Nagpur,India,balanced,home,1,Australia,AUS,116,120,10,0,True,caught,1,1,,unknown
+62,1168244,2019-03-08,2,chasing,27,JSCA International Stadium,Ranchi,India,balanced,home,1,Australia,AUS,123,95,16,1,True,bowled,1,1,,unknown
+63,1168245,2019-03-10,1,batting_first,26,"Punjab Cricket Association Stadium, Mohali",Mohali,India,batting,home,1,Australia,AUS,7,6,1,0,True,caught,0,0,,unknown
+64,1168246,2019-03-13,2,chasing,25,Arun Jaitley Stadium,Delhi,India,balanced,home,1,Australia,AUS,20,22,2,0,True,caught,0,0,,unknown
+41,1144490,2019-06-05,2,chasing,30,The Rose Bowl,Southampton,England,balanced,away,9,South Africa,SA,18,34,1,0,True,caught,0,0,,unknown
+42,1144496,2019-06-09,1,batting_first,14,The Oval,London,England,batting,away,1,Australia,AUS,82,77,4,2,True,caught,0,1,,unknown
+43,1144504,2019-06-16,1,batting_first,31,Old Trafford,Manchester,England,balanced,away,2,Pakistan,PAK,77,65,7,0,True,caught,0,1,,unknown
+44,1144516,2019-06-27,1,batting_first,31,Old Trafford,Manchester,England,balanced,away,13,West Indies,WI,72,82,8,0,True,caught,0,1,,unknown
+45,1144520,2019-06-30,2,chasing,15,Edgbaston,Birmingham,England,batting,away,10,England,ENG,66,76,7,0,True,caught,0,1,,unknown
+46,1144522,2019-07-02,1,batting_first,15,Edgbaston,Birmingham,England,batting,away,8,Bangladesh,BAN,26,27,3,0,True,caught,0,0,,unknown
+47,1144526,2019-07-06,2,chasing,29,Headingley,Leeds,England,pace_bounce,away,11,Sri Lanka,SL,34,41,3,0,False,not out,0,0,,unknown
+48,1144528,2019-07-09,2,chasing,31,Old Trafford,Manchester,England,balanced,away,3,New Zealand,NZ,1,6,0,0,True,lbw,0,0,,unknown
+74,1188625,2019-08-11,1,batting_first,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,13,West Indies,WI,120,125,14,1,True,caught,1,1,,unknown
+75,1188626,2019-08-14,2,chasing,50,Queen's Park Oval,Port of Spain,West Indies,balanced,away,13,West Indies,WI,114,99,14,0,False,not out,1,1,,unknown
+65,1187021,2019-12-15,1,batting_first,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,13,West Indies,WI,4,4,1,0,True,bowled,0,0,,unknown
+66,1187022,2019-12-18,1,batting_first,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,13,West Indies,WI,0,1,0,0,True,caught,0,0,,unknown
+67,1187023,2019-12-22,2,chasing,36,Barabati Stadium,Cuttack,India,balanced,home,13,West Indies,WI,85,81,9,0,True,bowled,0,1,,unknown
+68,1187027,2020-01-14,1,batting_first,65,Wankhede Stadium,Mumbai,India,batting,home,1,Australia,AUS,16,14,0,1,True,caught and bowled,0,0,,unknown
+69,1187028,2020-01-17,1,batting_first,93,Saurashtra Cricket Association Stadium,Rajkot,India,batting,home,1,Australia,AUS,78,76,6,0,True,caught,0,1,,unknown
+70,1187029,2020-01-19,2,chasing,62,M Chinnaswamy Stadium,Bengaluru,India,batting,home,1,Australia,AUS,89,91,8,0,True,bowled,0,1,,unknown
+71,1187682,2020-02-05,1,batting_first,12,Seddon Park,Hamilton,New Zealand,balanced,away,3,New Zealand,NZ,51,63,6,0,True,bowled,0,1,,unknown
+72,1187683,2020-02-08,2,chasing,11,Eden Park,Auckland,New Zealand,batting,away,3,New Zealand,NZ,15,25,1,0,True,bowled,0,0,,unknown
+73,1187684,2020-02-11,1,batting_first,56,Bay Oval,Mount Maunganui,New Zealand,batting,away,3,New Zealand,NZ,9,12,0,1,True,caught,0,0,,unknown
+76,1223955,2020-11-27,2,chasing,4,Sydney Cricket Ground (SCG),Sydney,Australia,balanced,away,1,Australia,AUS,21,21,2,1,True,caught,0,0,,unknown
+77,1223956,2020-11-29,2,chasing,4,Sydney Cricket Ground (SCG),Sydney,Australia,balanced,away,1,Australia,AUS,89,87,7,2,True,caught,0,1,,unknown
+78,1223957,2020-12-02,1,batting_first,6,Manuka Oval,Canberra,Australia,batting,away,1,Australia,AUS,63,78,5,0,True,caught,0,1,,unknown
+79,1243393,2021-03-23,1,batting_first,35,MCA Stadium,Pune,India,batting,home,10,England,ENG,56,60,6,0,True,caught,0,1,,unknown
+80,1243394,2021-03-26,1,batting_first,35,MCA Stadium,Pune,India,batting,home,10,England,ENG,66,79,3,1,True,caught,0,1,,unknown
+81,1243395,2021-03-28,1,batting_first,35,MCA Stadium,Pune,India,batting,home,10,England,ENG,7,10,1,0,True,bowled,0,0,,unknown
+84,1277082,2022-01-19,2,chasing,43,Boland Park,Paarl,South Africa,balanced,away,9,South Africa,SA,51,63,3,0,True,caught,0,1,,unknown
+85,1277083,2022-01-21,1,batting_first,43,Boland Park,Paarl,South Africa,balanced,away,9,South Africa,SA,0,5,0,0,True,caught,0,0,,unknown
+86,1277084,2022-01-23,2,chasing,69,Newlands,Cape Town,South Africa,balanced,away,9,South Africa,SA,65,84,5,0,True,caught,0,1,,unknown
+87,1278676,2022-02-06,2,chasing,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,13,West Indies,WI,8,4,2,0,True,caught,0,0,,unknown
+88,1278677,2022-02-09,1,batting_first,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,13,West Indies,WI,18,30,3,0,True,caught,0,0,,unknown
+89,1278678,2022-02-11,1,batting_first,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,13,West Indies,WI,0,2,0,0,True,caught,0,0,,unknown
+82,1276908,2022-07-14,2,chasing,21,Lord's,London,England,balanced,away,10,England,ENG,16,25,3,0,True,caught,0,0,,unknown
+83,1276909,2022-07-17,2,chasing,31,Old Trafford,Manchester,England,balanced,away,10,England,ENG,17,22,3,0,True,caught,0,0,,unknown
+90,1340845,2022-12-04,1,batting_first,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,9,15,1,0,True,caught,0,0,,unknown
+91,1340846,2022-12-07,2,chasing,22,Shere Bangla National Stadium,Dhaka,Bangladesh,spin_friendly,away,8,Bangladesh,BAN,5,6,1,0,True,bowled,0,0,,unknown
+92,1340847,2022-12-10,1,batting_first,79,Zahur Ahmed Chowdhury Stadium,Chattogram,Bangladesh,balanced,away,8,Bangladesh,BAN,113,91,11,2,True,caught,1,1,,unknown
+93,1348643,2023-01-10,1,batting_first,82,Barsapara Cricket Stadium,Guwahati,India,batting,home,11,Sri Lanka,SL,113,87,12,1,True,caught,1,1,,unknown
+94,1348644,2023-01-12,2,chasing,37,Eden Gardens,Kolkata,India,balanced,home,11,Sri Lanka,SL,4,9,1,0,True,bowled,0,0,,unknown
+95,1348645,2023-01-15,1,batting_first,84,Greenfield International Stadium,Thiruvananthapuram,India,batting,home,11,Sri Lanka,SL,166,110,13,8,False,not out,1,1,,unknown
+96,1348646,2023-01-18,1,batting_first,87,Rajiv Gandhi International Stadium,Hyderabad,India,batting,home,3,New Zealand,NZ,8,10,1,0,True,bowled,0,0,,unknown
+97,1348647,2023-01-21,2,chasing,119,Shaheed Veer Narayan Singh International Stadium,Raipur,India,batting,home,3,New Zealand,NZ,11,9,2,0,True,stumped,0,0,,unknown
+98,1348648,2023-01-24,1,batting_first,61,Holkar Cricket Stadium,Indore,India,batting,home,3,New Zealand,NZ,36,27,3,1,True,caught,0,0,,unknown
+99,1348656,2023-03-17,2,chasing,65,Wankhede Stadium,Mumbai,India,batting,home,1,Australia,AUS,4,9,1,0,True,lbw,0,0,,unknown
+100,1348657,2023-03-19,1,batting_first,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,1,Australia,AUS,31,35,4,0,True,lbw,0,0,,unknown
+101,1348658,2023-03-22,2,chasing,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,1,Australia,AUS,54,72,2,1,True,caught,0,1,,unknown
+112,1388394,2023-09-02,1,batting_first,54,Pallekele International Cricket Stadium,Kandy,Sri Lanka,balanced,away,2,Pakistan,PAK,4,7,1,0,True,bowled,0,0,,unknown
+113,1388406,2023-09-10,1,batting_first,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,2,Pakistan,PAK,122,94,9,3,False,not out,1,1,,unknown
+114,1388407,2023-09-12,1,batting_first,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,3,12,0,0,True,caught,0,0,,unknown
+115,1389390,2023-09-27,2,chasing,93,Saurashtra Cricket Association Stadium,Rajkot,India,batting,home,1,Australia,AUS,56,61,5,1,True,caught,0,1,,unknown
+102,1384396,2023-10-08,2,chasing,60,MA Chidambaram Stadium (Chepauk),Chennai,India,spin_friendly,home,1,Australia,AUS,85,116,6,0,True,caught,0,1,,unknown
+103,1384403,2023-10-14,2,chasing,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,2,Pakistan,PAK,16,18,3,0,True,caught,0,0,,unknown
+104,1384408,2023-10-19,2,chasing,35,MCA Stadium,Pune,India,batting,home,8,Bangladesh,BAN,103,97,6,4,False,not out,1,1,,unknown
+105,1384412,2023-10-22,2,chasing,24,HPCA Stadium,Dharamsala,India,pace_bounce,home,3,New Zealand,NZ,95,104,8,2,True,caught,0,1,,unknown
+106,1384420,2023-10-29,1,batting_first,113,Ekana Cricket Stadium,Lucknow,India,balanced,home,10,England,ENG,0,9,0,0,True,caught,0,0,,unknown
+107,1384424,2023-11-02,1,batting_first,65,Wankhede Stadium,Mumbai,India,batting,home,11,Sri Lanka,SL,88,94,11,0,True,caught,0,1,,unknown
+108,1384428,2023-11-05,1,batting_first,37,Eden Gardens,Kolkata,India,balanced,home,9,South Africa,SA,101,121,10,0,False,not out,1,1,,unknown
+109,1384436,2023-11-12,1,batting_first,62,M Chinnaswamy Stadium,Bengaluru,India,batting,home,20,Netherlands,NED,51,56,5,1,True,bowled,0,1,,unknown
+110,1384437,2023-11-15,1,batting_first,65,Wankhede Stadium,Mumbai,India,batting,home,3,New Zealand,NZ,117,113,9,2,True,caught,1,1,,unknown
+111,1384439,2023-11-19,1,batting_first,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,1,Australia,AUS,54,63,4,0,True,bowled,0,1,,unknown
+118,1442990,2024-08-02,2,chasing,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,24,32,2,0,True,lbw,0,0,,unknown
+119,1442991,2024-08-04,2,chasing,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,14,19,2,0,True,lbw,0,0,,unknown
+120,1442992,2024-08-07,2,chasing,55,R Premadasa Stadium,Colombo,Sri Lanka,balanced,away,11,Sri Lanka,SL,20,18,4,0,True,lbw,0,0,,unknown
+116,1439905,2025-02-09,2,chasing,36,Barabati Stadium,Cuttack,India,balanced,home,10,England,ENG,5,8,1,0,True,caught,0,0,,unknown
+117,1439906,2025-02-12,1,batting_first,104,Narendra Modi Stadium,Ahmedabad,India,balanced,home,10,England,ENG,52,55,7,1,True,caught,0,1,,unknown
+121,1466415,2025-02-20,2,chasing,46,Dubai International Cricket Stadium,Dubai,United Arab Emirates,balanced,away,8,Bangladesh,BAN,22,38,1,0,True,caught,0,0,,unknown
+122,1466418,2025-02-23,2,chasing,46,Dubai International Cricket Stadium,Dubai,United Arab Emirates,balanced,away,2,Pakistan,PAK,100,111,7,0,False,not out,1,1,,unknown
+123,1466425,2025-03-02,1,batting_first,46,Dubai International Cricket Stadium,Dubai,United Arab Emirates,balanced,away,3,New Zealand,NZ,11,14,2,0,True,caught,0,0,,unknown
+124,1466426,2025-03-04,2,chasing,46,Dubai International Cricket Stadium,Dubai,United Arab Emirates,balanced,away,1,Australia,AUS,84,98,5,0,True,caught,0,1,,unknown
+125,1466428,2025-03-09,2,chasing,46,Dubai International Cricket Stadium,Dubai,United Arab Emirates,balanced,away,3,New Zealand,NZ,1,2,0,0,True,lbw,0,0,,unknown
+126,1478904,2025-10-19,1,batting_first,41,Perth Stadium (Optus Stadium),Perth,Australia,pace_bounce,away,1,Australia,AUS,0,8,0,0,True,caught,0,0,,unknown
+127,1478905,2025-10-23,1,batting_first,5,Adelaide Oval,Adelaide,Australia,batting,away,1,Australia,AUS,0,4,0,0,True,lbw,0,0,,unknown
+128,1478906,2025-10-25,2,chasing,4,Sydney Cricket Ground (SCG),Sydney,Australia,balanced,away,1,Australia,AUS,74,81,7,0,False,not out,0,1,,unknown
+129,1479573,2025-11-30,1,batting_first,27,JSCA International Stadium,Ranchi,India,balanced,home,9,South Africa,SA,135,120,11,7,True,caught,1,1,,unknown
+130,1479574,2025-12-03,1,batting_first,119,Shaheed Veer Narayan Singh International Stadium,Raipur,India,batting,home,9,South Africa,SA,102,93,7,2,True,caught,1,1,,unknown
+131,1479575,2025-12-06,2,chasing,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,9,South Africa,SA,65,45,6,3,False,not out,0,1,,unknown
+132,1490231,2026-01-11,2,chasing,130,Kotambi Stadium,Vadodara,India,batting,home,3,New Zealand,NZ,93,91,8,1,True,caught,0,1,,unknown
+133,1490232,2026-01-14,1,batting_first,131,Niranjan Shah Stadium,Rajkot,India,batting,home,3,New Zealand,NZ,23,29,2,0,True,bowled,0,0,,unknown
+134,1490233,2026-01-18,2,chasing,61,Holkar Cricket Stadium,Indore,India,batting,home,3,New Zealand,NZ,124,108,10,3,True,caught,1,1,,unknown
+135,1496579,2026-07-14,2,chasing,15,Edgbaston,Birmingham,England,batting,away,10,England,ENG,5,6,1,0,True,lbw,0,0,,unknown
+136,1496580,2026-07-16,1,batting_first,16,Sophia Gardens,Cardiff,England,balanced,away,10,England,ENG,65,66,8,0,True,caught,0,1,,unknown
+137,1496581,2026-07-19,2,chasing,21,Lord's,London,England,balanced,away,10,England,ENG,74,60,4,3,True,caught,0,1,,unknown
+138,1529227,2026-09-27,2,chasing,84,Greenfield International Stadium,Thiruvananthapuram,India,batting,home,13,West Indies,WI,139,88,10,9,False,not out,1,1,,unknown
+139,1529228,2026-09-30,2,chasing,82,Barsapara Cricket Stadium,Guwahati,India,batting,home,13,West Indies,WI,29,19,3,1,True,caught,0,0,,unknown
+140,1529229,2026-10-03,1,batting_first,137,Maharaja Yadavindra Singh IS Bindra Stadium,New Chandigarh,India,balanced,home,13,West Indies,WI,0,1,0,0,True,bowled,0,0,,unknown
+143,1539437,2026-11-04,2,chasing,11,Eden Park,Auckland,New Zealand,batting,away,3,New Zealand,NZ,74,51,13,1,True,caught,0,1,,unknown
+144,1539438,2026-11-07,2,chasing,138,Hnry Stadium,Wellington,New Zealand,balanced,away,3,New Zealand,NZ,7,7,1,0,True,caught,0,0,,unknown
+145,1539440,2026-11-13,2,chasing,56,Bay Oval,Mount Maunganui,New Zealand,batting,away,3,New Zealand,NZ,0,4,0,0,True,bowled,0,0,,unknown
+146,1539441,2026-11-15,1,batting_first,56,Bay Oval,Mount Maunganui,New Zealand,batting,away,3,New Zealand,NZ,5,7,0,0,True,caught,0,0,,unknown
+141,1529235,2026-12-13,1,batting_first,28,ACA-VDCA Cricket Stadium,Visakhapatnam,India,batting,home,11,Sri Lanka,SL,136,96,14,6,True,caught,1,1,,unknown
+142,1529236,2026-12-16,1,batting_first,62,M Chinnaswamy Stadium,Bengaluru,India,batting,home,11,Sri Lanka,SL,11,12,1,0,True,caught,0,0,,unknown

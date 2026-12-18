@@ -1,0 +1,46 @@
+# Optional: run PostgreSQL + backend in Docker (frontend can still run with `npm run dev` on the host).
+# Docker is NOT required for local development — the default setup uses SQLite.
+# Usage:  docker compose up --build
+# Then:   cd frontend && npm run dev
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: virat
+      POSTGRES_PASSWORD: virat
+      POSTGRES_DB: virat_centuries
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U virat -d virat_centuries"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    image: python:3.12-slim
+    working_dir: /workspace/backend
+    volumes:
+      - .:/workspace
+    environment:
+      DATABASE_URL: postgresql://virat:virat@db:5432/virat_centuries
+      FRONTEND_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      ADMIN_API_KEY: ${ADMIN_API_KEY:-change-me-admin-key}
+      FIXTURES_PROVIDER: ${FIXTURES_PROVIDER:-mock}
+      CRICAPI_KEY: ${CRICAPI_KEY:-}
+      SPORTMONKS_KEY: ${SPORTMONKS_KEY:-}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    # Installs dependencies, bootstraps data idempotently (download/ingest/seed/backtest) and starts the API.
+    command: >
+      sh -c "pip install --no-cache-dir -r requirements.txt &&
+             python -m app.scripts.bootstrap &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000"
+
+volumes:
+  pgdata:

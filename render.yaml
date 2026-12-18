@@ -1,0 +1,42 @@
+# Render Blueprint for the backend + PostgreSQL database.
+# Frontend is deployed separately on Vercel (root directory: frontend).
+#
+# After the first deploy, open the backend service's Render Shell and run once:
+#   python -m app.scripts.bootstrap
+# (downloads Cricsheet ODI data, ingests it into PostgreSQL, seeds settings/scenarios, runs the backtest)
+services:
+  - type: web
+    name: virat-century-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: DATABASE_URL
+        fromDatabase:
+          name: virat-century-db
+          property: connectionString
+      - key: FRONTEND_ORIGINS
+        sync: false # set to https://<your-vercel-app>.vercel.app in the Render dashboard
+      - key: ADMIN_API_KEY
+        generateValue: true # copy the generated value from the dashboard when using the admin panel
+      - key: FIXTURES_PROVIDER
+        value: mock # or cricapi / sportmonks
+      - key: CRICAPI_KEY
+        sync: false
+      - key: SPORTMONKS_KEY
+        sync: false
+      - key: MODEL_VERSION
+        value: v1.0
+      - key: SIMULATIONS
+        value: "10000"
+
+databases:
+  - name: virat-century-db
+    plan: free
+    databaseName: virat_centuries
+    user: virat

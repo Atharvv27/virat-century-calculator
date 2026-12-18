@@ -1,0 +1,42 @@
+[
+  {
+    "external_id": "mock-odi-001",
+    "days_from_now": 8,
+    "hour_utc": 8,
+    "series_name": "India vs Australia ODI Series (sample)",
+    "opponent_name": "Australia",
+    "venue_name": "Wankhede Stadium, Mumbai"
+  },
+  {
+    "external_id": "mock-odi-002",
+    "days_from_now": 13,
+    "hour_utc": 8,
+    "series_name": "India vs England ODI Series (sample)",
+    "opponent_name": "England",
+    "venue_name": "Eden Gardens, Kolkata"
+  },
+  {
+    "external_id": "mock-odi-003",
+    "days_from_now": 21,
+    "hour_utc": 8,
+    "series_name": "India vs New Zealand ODI Series (sample)",
+    "opponent_name": "New Zealand",
+    "venue_name": "M Chinnaswamy Stadium, Bengaluru"
+  },
+  {
+    "external_id": "mock-odi-004",
+    "days_from_now": 30,
+    "hour_utc": 8,
+    "series_name": "India vs South Africa ODI Series (sample)",
+    "opponent_name": "South Africa",
+    "venue_name": "Narendra Modi Stadium, Ahmedabad"
+  },
+  {
+    "external_id": "mock-odi-005",
+    "days_from_now": 41,
+    "hour_utc": 9,
+    "series_name": "India vs Sri Lanka ODI Series (sample)",
+    "opponent_name": "Sri Lanka",
+    "venue_name": "R Premadasa Stadium, Colombo"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "2027 World Cup tak",
+    "description": "June 2027 (ODI World Cup window) tak khelta hai, ~20 ODIs per year.",
+    "end_date": "2027-06-30",
+    "matches_per_year": 20,
+    "is_preset": true,
+    "sort_order": 1
+  },
+  {
+    "name": "2028 tak",
+    "description": "December 2028 tak khelta hai, ~20 ODIs per year.",
+    "end_date": "2028-12-31",
+    "matches_per_year": 20,
+    "is_preset": true,
+    "sort_order": 2
+  },
+  {
+    "name": "2030 tak (full fitness)",
+    "description": "December 2030 tak, ~22 ODIs per year.",
+    "end_date": "2030-12-31",
+    "matches_per_year": 22,
+    "is_preset": true,
+    "sort_order": 3
+  },
+  {
+    "name": "Sirf 2 saal, 12 ODIs/saal (workload managed)",
+    "description": "2030 ke bajaye sirf 2 saal aur, halka workload.",
+    "remaining_years": 2,
+    "matches_per_year": 12,
+    "is_preset": true,
+    "sort_order": 4
+  }
+]

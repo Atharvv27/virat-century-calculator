@@ -1,0 +1,39 @@
+# ---- Secrets / environment (never commit real keys) ----
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# ---- Vercel local project links ----
+.vercel/
+**/.vercel/
+
+# ---- Python ----
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+backend/data/*.db
+backend/data/deploy/
+backend/data/*.db-journal
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# ---- Node / Next.js ----
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# ---- Large re-downloadable raw data (Cricsheet archive) ----
+data/raw/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

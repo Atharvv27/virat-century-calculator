@@ -1,0 +1,9 @@
+# Files that never belong in a Vercel deployment
+.venv/
+tests/
+.pytest_cache/
+**/__pycache__/
+*.pyc
+.env
+.env.*
+data/raw/
